@@ -1,0 +1,1655 @@
+{
+  "dataset_version": "1.0.0",
+  "synthetic": true,
+  "baseline": {
+    "scenario": {
+      "ship": "AURORA",
+      "weather": "mistral",
+      "deadline": 78,
+      "max_wave": 3.5,
+      "fuel_price": 780,
+      "co2_limit": 1500,
+      "min_stops": 2,
+      "required_port": "",
+      "fuel_weight": 0.5,
+      "time_weight": 0.3,
+      "comfort_weight": 0.2
+    },
+    "excluded": [],
+    "incompatible_ports": [],
+    "weather": [
+      {
+        "id": "LION",
+        "name": "Golfe du Lion",
+        "lon": 4.5,
+        "lat": 42.1,
+        "wave": 3.12,
+        "wind": 39.0
+      },
+      {
+        "id": "BALEAR",
+        "name": "Bassin des Baléares",
+        "lon": 5.2,
+        "lat": 39.7,
+        "wave": 1.36,
+        "wind": 17.0
+      },
+      {
+        "id": "CORSICA",
+        "name": "Mer de Corse",
+        "lon": 8.0,
+        "lat": 40.4,
+        "wave": 2.2,
+        "wind": 26.4
+      },
+      {
+        "id": "TYRRH",
+        "name": "Mer Tyrrhénienne",
+        "lon": 12.0,
+        "lat": 40.0,
+        "wave": 0.805,
+        "wind": 10.3
+      },
+      {
+        "id": "SICILY",
+        "name": "Canal de Sicile",
+        "lon": 11.2,
+        "lat": 37.7,
+        "wave": 1.17,
+        "wind": 14.3
+      }
+    ],
+    "solver": "HiGHS / SciPy MILP",
+    "elapsed_ms": 18.6,
+    "binary_variables": 39,
+    "constraints": 112,
+    "weights": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "status": "optimal",
+    "objective": 0.5882500766843177,
+    "mip_gap": 0.0,
+    "path": [
+      {
+        "leg": "BCN-AJA",
+        "origin": "BCN",
+        "destination": "AJA",
+        "speed": 14,
+        "distance": 335,
+        "sea_time": 25.1244975100498,
+        "dwell": 0,
+        "duration": 25.1244975100498,
+        "fuel": 61.11421734528274,
+        "cost": 47669.08952932054,
+        "co2": 195.93218080897645,
+        "discomfort": 7.027911293625981,
+        "wave": 1.36,
+        "zone": "BALEAR",
+        "departure": 0,
+        "arrival": 25.1244975100498
+      },
+      {
+        "leg": "AJA-CAG",
+        "origin": "AJA",
+        "destination": "CAG",
+        "speed": 14,
+        "distance": 225,
+        "sea_time": 17.412165299489242,
+        "dwell": 6,
+        "duration": 23.412165299489242,
+        "fuel": 47.14636479847747,
+        "cost": 36774.164542812425,
+        "co2": 151.15124554391878,
+        "discomfort": 12.745275069218733,
+        "wave": 2.2,
+        "zone": "CORSICA",
+        "departure": 31.1244975100498,
+        "arrival": 48.53666280953904
+      },
+      {
+        "leg": "CAG-TUN",
+        "origin": "CAG",
+        "destination": "TUN",
+        "speed": 14,
+        "distance": 170,
+        "sea_time": 12.661338973835715,
+        "dwell": 6,
+        "duration": 18.661338973835715,
+        "fuel": 33.154050123066725,
+        "cost": 25860.159095992047,
+        "co2": 106.29188469455192,
+        "discomfort": 2.6212137010583385,
+        "wave": 1.17,
+        "zone": "SICILY",
+        "departure": 54.53666280953904,
+        "arrival": 67.19800178337475
+      }
+    ],
+    "ports": [
+      "BCN",
+      "AJA",
+      "CAG",
+      "TUN"
+    ],
+    "totals": {
+      "distance": 730,
+      "duration": 67.19800178337476,
+      "sea_time": 55.19800178337476,
+      "fuel": 141.41463226682694,
+      "cost": 110303.41316812501,
+      "co2": 453.37531104744716,
+      "discomfort": 22.394400063903053,
+      "comfort": 71.1384110676441,
+      "stops": 2,
+      "margin": 10.801998216625236
+    },
+    "lp": {
+      "status": "optimal",
+      "objective": 0.5882500766843177,
+      "deadline_dual": -0.0,
+      "iterations": 14,
+      "fractional_variables": 0,
+      "gap_percent": 0
+    }
+  },
+  "strategies": [
+    {
+      "scenario": {
+        "ship": "AURORA",
+        "weather": "mistral",
+        "deadline": 78,
+        "max_wave": 3.5,
+        "fuel_price": 780,
+        "co2_limit": 1500,
+        "min_stops": 2,
+        "required_port": "",
+        "fuel_weight": 0.5,
+        "time_weight": 0.3,
+        "comfort_weight": 0.2
+      },
+      "excluded": [],
+      "incompatible_ports": [],
+      "weather": [
+        {
+          "id": "LION",
+          "name": "Golfe du Lion",
+          "lon": 4.5,
+          "lat": 42.1,
+          "wave": 3.12,
+          "wind": 39.0
+        },
+        {
+          "id": "BALEAR",
+          "name": "Bassin des Baléares",
+          "lon": 5.2,
+          "lat": 39.7,
+          "wave": 1.36,
+          "wind": 17.0
+        },
+        {
+          "id": "CORSICA",
+          "name": "Mer de Corse",
+          "lon": 8.0,
+          "lat": 40.4,
+          "wave": 2.2,
+          "wind": 26.4
+        },
+        {
+          "id": "TYRRH",
+          "name": "Mer Tyrrhénienne",
+          "lon": 12.0,
+          "lat": 40.0,
+          "wave": 0.805,
+          "wind": 10.3
+        },
+        {
+          "id": "SICILY",
+          "name": "Canal de Sicile",
+          "lon": 11.2,
+          "lat": 37.7,
+          "wave": 1.17,
+          "wind": 14.3
+        }
+      ],
+      "solver": "HiGHS / SciPy MILP",
+      "elapsed_ms": 12.4,
+      "binary_variables": 39,
+      "constraints": 112,
+      "weights": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "status": "optimal",
+      "objective": 0.5882500766843177,
+      "mip_gap": 0.0,
+      "path": [
+        {
+          "leg": "BCN-AJA",
+          "origin": "BCN",
+          "destination": "AJA",
+          "speed": 14,
+          "distance": 335,
+          "sea_time": 25.1244975100498,
+          "dwell": 0,
+          "duration": 25.1244975100498,
+          "fuel": 61.11421734528274,
+          "cost": 47669.08952932054,
+          "co2": 195.93218080897645,
+          "discomfort": 7.027911293625981,
+          "wave": 1.36,
+          "zone": "BALEAR",
+          "departure": 0,
+          "arrival": 25.1244975100498
+        },
+        {
+          "leg": "AJA-CAG",
+          "origin": "AJA",
+          "destination": "CAG",
+          "speed": 14,
+          "distance": 225,
+          "sea_time": 17.412165299489242,
+          "dwell": 6,
+          "duration": 23.412165299489242,
+          "fuel": 47.14636479847747,
+          "cost": 36774.164542812425,
+          "co2": 151.15124554391878,
+          "discomfort": 12.745275069218733,
+          "wave": 2.2,
+          "zone": "CORSICA",
+          "departure": 31.1244975100498,
+          "arrival": 48.53666280953904
+        },
+        {
+          "leg": "CAG-TUN",
+          "origin": "CAG",
+          "destination": "TUN",
+          "speed": 14,
+          "distance": 170,
+          "sea_time": 12.661338973835715,
+          "dwell": 6,
+          "duration": 18.661338973835715,
+          "fuel": 33.154050123066725,
+          "cost": 25860.159095992047,
+          "co2": 106.29188469455192,
+          "discomfort": 2.6212137010583385,
+          "wave": 1.17,
+          "zone": "SICILY",
+          "departure": 54.53666280953904,
+          "arrival": 67.19800178337475
+        }
+      ],
+      "ports": [
+        "BCN",
+        "AJA",
+        "CAG",
+        "TUN"
+      ],
+      "totals": {
+        "distance": 730,
+        "duration": 67.19800178337476,
+        "sea_time": 55.19800178337476,
+        "fuel": 141.41463226682694,
+        "cost": 110303.41316812501,
+        "co2": 453.37531104744716,
+        "discomfort": 22.394400063903053,
+        "comfort": 71.1384110676441,
+        "stops": 2,
+        "margin": 10.801998216625236
+      },
+      "lp": null,
+      "id": "balanced",
+      "label": "Équilibre",
+      "nondominated": true
+    },
+    {
+      "scenario": {
+        "ship": "AURORA",
+        "weather": "mistral",
+        "deadline": 78,
+        "max_wave": 3.5,
+        "fuel_price": 780,
+        "co2_limit": 1500,
+        "min_stops": 2,
+        "required_port": "",
+        "fuel_weight": 0.9,
+        "time_weight": 0.05,
+        "comfort_weight": 0.05
+      },
+      "excluded": [],
+      "incompatible_ports": [],
+      "weather": [
+        {
+          "id": "LION",
+          "name": "Golfe du Lion",
+          "lon": 4.5,
+          "lat": 42.1,
+          "wave": 3.12,
+          "wind": 39.0
+        },
+        {
+          "id": "BALEAR",
+          "name": "Bassin des Baléares",
+          "lon": 5.2,
+          "lat": 39.7,
+          "wave": 1.36,
+          "wind": 17.0
+        },
+        {
+          "id": "CORSICA",
+          "name": "Mer de Corse",
+          "lon": 8.0,
+          "lat": 40.4,
+          "wave": 2.2,
+          "wind": 26.4
+        },
+        {
+          "id": "TYRRH",
+          "name": "Mer Tyrrhénienne",
+          "lon": 12.0,
+          "lat": 40.0,
+          "wave": 0.805,
+          "wind": 10.3
+        },
+        {
+          "id": "SICILY",
+          "name": "Canal de Sicile",
+          "lon": 11.2,
+          "lat": 37.7,
+          "wave": 1.17,
+          "wind": 14.3
+        }
+      ],
+      "solver": "HiGHS / SciPy MILP",
+      "elapsed_ms": 14.4,
+      "binary_variables": 39,
+      "constraints": 112,
+      "weights": [
+        0.9,
+        0.05,
+        0.05
+      ],
+      "status": "optimal",
+      "objective": 0.6009806169765353,
+      "mip_gap": 0.0,
+      "path": [
+        {
+          "leg": "BCN-AJA",
+          "origin": "BCN",
+          "destination": "AJA",
+          "speed": 14,
+          "distance": 335,
+          "sea_time": 25.1244975100498,
+          "dwell": 0,
+          "duration": 25.1244975100498,
+          "fuel": 61.11421734528274,
+          "cost": 47669.08952932054,
+          "co2": 195.93218080897645,
+          "discomfort": 7.027911293625981,
+          "wave": 1.36,
+          "zone": "BALEAR",
+          "departure": 0,
+          "arrival": 25.1244975100498
+        },
+        {
+          "leg": "AJA-CAG",
+          "origin": "AJA",
+          "destination": "CAG",
+          "speed": 14,
+          "distance": 225,
+          "sea_time": 17.412165299489242,
+          "dwell": 6,
+          "duration": 23.412165299489242,
+          "fuel": 47.14636479847747,
+          "cost": 36774.164542812425,
+          "co2": 151.15124554391878,
+          "discomfort": 12.745275069218733,
+          "wave": 2.2,
+          "zone": "CORSICA",
+          "departure": 31.1244975100498,
+          "arrival": 48.53666280953904
+        },
+        {
+          "leg": "CAG-TUN",
+          "origin": "CAG",
+          "destination": "TUN",
+          "speed": 14,
+          "distance": 170,
+          "sea_time": 12.661338973835715,
+          "dwell": 6,
+          "duration": 18.661338973835715,
+          "fuel": 33.154050123066725,
+          "cost": 25860.159095992047,
+          "co2": 106.29188469455192,
+          "discomfort": 2.6212137010583385,
+          "wave": 1.17,
+          "zone": "SICILY",
+          "departure": 54.53666280953904,
+          "arrival": 67.19800178337475
+        }
+      ],
+      "ports": [
+        "BCN",
+        "AJA",
+        "CAG",
+        "TUN"
+      ],
+      "totals": {
+        "distance": 730,
+        "duration": 67.19800178337476,
+        "sea_time": 55.19800178337476,
+        "fuel": 141.41463226682694,
+        "cost": 110303.41316812501,
+        "co2": 453.37531104744716,
+        "discomfort": 22.394400063903053,
+        "comfort": 71.1384110676441,
+        "stops": 2,
+        "margin": 10.801998216625236
+      },
+      "lp": null,
+      "id": "eco",
+      "label": "Éco-navigation",
+      "nondominated": true
+    },
+    {
+      "scenario": {
+        "ship": "AURORA",
+        "weather": "mistral",
+        "deadline": 78,
+        "max_wave": 3.5,
+        "fuel_price": 780,
+        "co2_limit": 1500,
+        "min_stops": 2,
+        "required_port": "",
+        "fuel_weight": 0.05,
+        "time_weight": 0.9,
+        "comfort_weight": 0.05
+      },
+      "excluded": [],
+      "incompatible_ports": [],
+      "weather": [
+        {
+          "id": "LION",
+          "name": "Golfe du Lion",
+          "lon": 4.5,
+          "lat": 42.1,
+          "wave": 3.12,
+          "wind": 39.0
+        },
+        {
+          "id": "BALEAR",
+          "name": "Bassin des Baléares",
+          "lon": 5.2,
+          "lat": 39.7,
+          "wave": 1.36,
+          "wind": 17.0
+        },
+        {
+          "id": "CORSICA",
+          "name": "Mer de Corse",
+          "lon": 8.0,
+          "lat": 40.4,
+          "wave": 2.2,
+          "wind": 26.4
+        },
+        {
+          "id": "TYRRH",
+          "name": "Mer Tyrrhénienne",
+          "lon": 12.0,
+          "lat": 40.0,
+          "wave": 0.805,
+          "wind": 10.3
+        },
+        {
+          "id": "SICILY",
+          "name": "Canal de Sicile",
+          "lon": 11.2,
+          "lat": 37.7,
+          "wave": 1.17,
+          "wind": 14.3
+        }
+      ],
+      "solver": "HiGHS / SciPy MILP",
+      "elapsed_ms": 22.3,
+      "binary_variables": 39,
+      "constraints": 112,
+      "weights": [
+        0.05,
+        0.9,
+        0.05
+      ],
+      "status": "optimal",
+      "objective": 0.6059753887255324,
+      "mip_gap": 0.0,
+      "path": [
+        {
+          "leg": "BCN-AJA",
+          "origin": "BCN",
+          "destination": "AJA",
+          "speed": 22,
+          "distance": 335,
+          "sea_time": 15.988316597304417,
+          "dwell": 0,
+          "duration": 15.988316597304417,
+          "fuel": 130.190485516889,
+          "cost": 101548.57870317342,
+          "co2": 417.3906965671461,
+          "discomfort": 11.0438606042694,
+          "wave": 1.36,
+          "zone": "BALEAR",
+          "departure": 0,
+          "arrival": 15.988316597304417
+        },
+        {
+          "leg": "AJA-CAG",
+          "origin": "AJA",
+          "destination": "CAG",
+          "speed": 22,
+          "distance": 225,
+          "sea_time": 11.0804688269477,
+          "dwell": 6,
+          "duration": 17.0804688269477,
+          "fuel": 98.09269546311799,
+          "cost": 76512.30246123203,
+          "co2": 314.4851816547563,
+          "discomfort": 20.02828939448658,
+          "wave": 2.2,
+          "zone": "CORSICA",
+          "departure": 21.98831659730442,
+          "arrival": 33.06878542425212
+        },
+        {
+          "leg": "CAG-TUN",
+          "origin": "CAG",
+          "destination": "TUN",
+          "speed": 22,
+          "distance": 170,
+          "sea_time": 8.057215710622728,
+          "dwell": 6,
+          "duration": 14.057215710622728,
+          "fuel": 67.45901559561122,
+          "cost": 52618.032164576754,
+          "co2": 216.27360399952957,
+          "discomfort": 4.119050101663104,
+          "wave": 1.17,
+          "zone": "SICILY",
+          "departure": 39.06878542425212,
+          "arrival": 47.12600113487485
+        }
+      ],
+      "ports": [
+        "BCN",
+        "AJA",
+        "CAG",
+        "TUN"
+      ],
+      "totals": {
+        "distance": 730,
+        "duration": 47.12600113487485,
+        "sea_time": 35.12600113487484,
+        "fuel": 295.7421965756182,
+        "cost": 230678.9133289822,
+        "co2": 948.149482221432,
+        "discomfort": 35.19120010041908,
+        "comfort": 49.95363939093218,
+        "stops": 2,
+        "margin": 30.873998865125152
+      },
+      "lp": null,
+      "id": "fast",
+      "label": "Priorité horaire",
+      "nondominated": true
+    },
+    {
+      "scenario": {
+        "ship": "AURORA",
+        "weather": "mistral",
+        "deadline": 78,
+        "max_wave": 3.5,
+        "fuel_price": 780,
+        "co2_limit": 1500,
+        "min_stops": 2,
+        "required_port": "",
+        "fuel_weight": 0.1,
+        "time_weight": 0.1,
+        "comfort_weight": 0.8
+      },
+      "excluded": [],
+      "incompatible_ports": [],
+      "weather": [
+        {
+          "id": "LION",
+          "name": "Golfe du Lion",
+          "lon": 4.5,
+          "lat": 42.1,
+          "wave": 3.12,
+          "wind": 39.0
+        },
+        {
+          "id": "BALEAR",
+          "name": "Bassin des Baléares",
+          "lon": 5.2,
+          "lat": 39.7,
+          "wave": 1.36,
+          "wind": 17.0
+        },
+        {
+          "id": "CORSICA",
+          "name": "Mer de Corse",
+          "lon": 8.0,
+          "lat": 40.4,
+          "wave": 2.2,
+          "wind": 26.4
+        },
+        {
+          "id": "TYRRH",
+          "name": "Mer Tyrrhénienne",
+          "lon": 12.0,
+          "lat": 40.0,
+          "wave": 0.805,
+          "wind": 10.3
+        },
+        {
+          "id": "SICILY",
+          "name": "Canal de Sicile",
+          "lon": 11.2,
+          "lat": 37.7,
+          "wave": 1.17,
+          "wind": 14.3
+        }
+      ],
+      "solver": "HiGHS / SciPy MILP",
+      "elapsed_ms": 11.6,
+      "binary_variables": 39,
+      "constraints": 112,
+      "weights": [
+        0.1,
+        0.1,
+        0.8
+      ],
+      "status": "optimal",
+      "objective": 0.2424516576099081,
+      "mip_gap": 0.0,
+      "path": [
+        {
+          "leg": "BCN-CAG",
+          "origin": "BCN",
+          "destination": "CAG",
+          "speed": 14,
+          "distance": 440,
+          "sea_time": 32.999340013199735,
+          "dwell": 0,
+          "duration": 32.999340013199735,
+          "fuel": 80.26941979678925,
+          "cost": 62610.14744149562,
+          "co2": 257.3437598685063,
+          "discomfort": 9.23068946028487,
+          "wave": 1.36,
+          "zone": "BALEAR",
+          "departure": 0,
+          "arrival": 32.999340013199735
+        },
+        {
+          "leg": "CAG-PMO",
+          "origin": "CAG",
+          "destination": "PMO",
+          "speed": 14,
+          "distance": 240,
+          "sea_time": 17.639860204107883,
+          "dwell": 6,
+          "duration": 23.639860204107883,
+          "fuel": 44.2078483540055,
+          "cost": 34482.12171612429,
+          "co2": 141.73036182294163,
+          "discomfort": 1.728772993918468,
+          "wave": 0.805,
+          "zone": "TYRRH",
+          "departure": 38.999340013199735,
+          "arrival": 56.63920021730762
+        },
+        {
+          "leg": "PMO-TUN",
+          "origin": "PMO",
+          "destination": "TUN",
+          "speed": 14,
+          "distance": 200,
+          "sea_time": 14.89569291039496,
+          "dwell": 6,
+          "duration": 20.89569291039496,
+          "fuel": 38.52829426243144,
+          "cost": 30052.069524696522,
+          "co2": 123.52171140535519,
+          "discomfort": 3.083780824774516,
+          "wave": 1.17,
+          "zone": "SICILY",
+          "departure": 62.63920021730762,
+          "arrival": 77.53489312770257
+        }
+      ],
+      "ports": [
+        "BCN",
+        "CAG",
+        "PMO",
+        "TUN"
+      ],
+      "totals": {
+        "distance": 880,
+        "duration": 77.53489312770257,
+        "sea_time": 65.53489312770257,
+        "fuel": 163.0055624132262,
+        "cost": 127144.33868231643,
+        "co2": 522.5958330968032,
+        "discomfort": 14.043243278977855,
+        "comfort": 82.35288747249558,
+        "stops": 2,
+        "margin": 0.46510687229742587
+      },
+      "lp": null,
+      "id": "comfort",
+      "label": "Confort passagers",
+      "nondominated": true
+    }
+  ],
+  "sensitivity": [
+    {
+      "deadline": 60,
+      "status": "optimal",
+      "objective": 0.6577572363913897,
+      "totals": {
+        "distance": 730,
+        "duration": 58.8011492314002,
+        "sea_time": 46.8011492314002,
+        "fuel": 186.33132440658594,
+        "cost": 145338.43303713703,
+        "co2": 597.3782260475144,
+        "discomfort": 25.151292919527144,
+        "comfort": 65.04455975688799,
+        "stops": 2,
+        "margin": 1.1988507685997973
+      },
+      "ports": [
+        "BCN",
+        "AJA",
+        "CAG",
+        "TUN"
+      ]
+    },
+    {
+      "deadline": 69,
+      "status": "optimal",
+      "objective": 0.5882500766843177,
+      "totals": {
+        "distance": 730,
+        "duration": 67.19800178337476,
+        "sea_time": 55.19800178337476,
+        "fuel": 141.41463226682694,
+        "cost": 110303.41316812501,
+        "co2": 453.37531104744716,
+        "discomfort": 22.394400063903053,
+        "comfort": 71.1384110676441,
+        "stops": 2,
+        "margin": 1.8019982166252362
+      },
+      "ports": [
+        "BCN",
+        "AJA",
+        "CAG",
+        "TUN"
+      ]
+    },
+    {
+      "deadline": 78,
+      "status": "optimal",
+      "objective": 0.5882500766843177,
+      "totals": {
+        "distance": 730,
+        "duration": 67.19800178337476,
+        "sea_time": 55.19800178337476,
+        "fuel": 141.41463226682694,
+        "cost": 110303.41316812501,
+        "co2": 453.37531104744716,
+        "discomfort": 22.394400063903053,
+        "comfort": 71.1384110676441,
+        "stops": 2,
+        "margin": 10.801998216625236
+      },
+      "ports": [
+        "BCN",
+        "AJA",
+        "CAG",
+        "TUN"
+      ]
+    },
+    {
+      "deadline": 87,
+      "status": "optimal",
+      "objective": 0.5882500766843177,
+      "totals": {
+        "distance": 730,
+        "duration": 67.19800178337476,
+        "sea_time": 55.19800178337476,
+        "fuel": 141.41463226682694,
+        "cost": 110303.41316812501,
+        "co2": 453.37531104744716,
+        "discomfort": 22.394400063903053,
+        "comfort": 71.1384110676441,
+        "stops": 2,
+        "margin": 19.801998216625236
+      },
+      "ports": [
+        "BCN",
+        "AJA",
+        "CAG",
+        "TUN"
+      ]
+    },
+    {
+      "deadline": 96,
+      "status": "optimal",
+      "objective": 0.5882500766843177,
+      "totals": {
+        "distance": 730,
+        "duration": 67.19800178337476,
+        "sea_time": 55.19800178337476,
+        "fuel": 141.41463226682694,
+        "cost": 110303.41316812501,
+        "co2": 453.37531104744716,
+        "discomfort": 22.394400063903053,
+        "comfort": 71.1384110676441,
+        "stops": 2,
+        "margin": 28.801998216625236
+      },
+      "ports": [
+        "BCN",
+        "AJA",
+        "CAG",
+        "TUN"
+      ]
+    }
+  ],
+  "algorithms": {
+    "bfs": [
+      "BCN",
+      "MRS",
+      "AJA",
+      "CAG",
+      "CIV",
+      "PMO",
+      "TUN",
+      "NAP"
+    ],
+    "dfs": [
+      "BCN",
+      "MRS",
+      "AJA",
+      "CAG",
+      "PMO",
+      "TUN",
+      "CIV",
+      "NAP"
+    ],
+    "shortest": [
+      "BCN",
+      "CAG",
+      "TUN"
+    ],
+    "distance": 610,
+    "max_flow": 4,
+    "min_cut": 4,
+    "cut_edges": [
+      {
+        "origin": "CAG",
+        "destination": "TUN",
+        "capacity": 2
+      },
+      {
+        "origin": "PMO",
+        "destination": "TUN",
+        "capacity": 2
+      }
+    ],
+    "flows": [
+      {
+        "origin": "BCN",
+        "destination": "CAG",
+        "value": 4
+      },
+      {
+        "origin": "CAG",
+        "destination": "PMO",
+        "value": 2
+      },
+      {
+        "origin": "CAG",
+        "destination": "TUN",
+        "value": 2
+      },
+      {
+        "origin": "PMO",
+        "destination": "TUN",
+        "value": 2
+      }
+    ],
+    "note": "Flot pédagogique de créneaux par jour sur les corridors filtrés. Il ne calcule pas la route du paquebot. Dijkstra ignore horaires, nombre d’escales et plafond CO₂."
+  },
+  "cases": {
+    "rough_weather": {
+      "scenario": {
+        "ship": "AURORA",
+        "weather": "storm",
+        "deadline": 78,
+        "max_wave": 3.5,
+        "fuel_price": 780,
+        "co2_limit": 1500,
+        "min_stops": 2,
+        "required_port": "",
+        "fuel_weight": 0.5,
+        "time_weight": 0.3,
+        "comfort_weight": 0.2
+      },
+      "excluded": [
+        {
+          "leg": "BCN-MRS",
+          "reasons": [
+            "Vagues 4.80 m > seuil 3.50 m"
+          ]
+        },
+        {
+          "leg": "MRS-AJA",
+          "reasons": [
+            "Vagues 4.80 m > seuil 3.50 m"
+          ]
+        },
+        {
+          "leg": "MRS-CIV",
+          "reasons": [
+            "Vagues 4.80 m > seuil 3.50 m"
+          ]
+        }
+      ],
+      "incompatible_ports": [],
+      "weather": [
+        {
+          "id": "LION",
+          "name": "Golfe du Lion",
+          "lon": 4.5,
+          "lat": 42.1,
+          "wave": 4.8,
+          "wind": 60.0
+        },
+        {
+          "id": "BALEAR",
+          "name": "Bassin des Baléares",
+          "lon": 5.2,
+          "lat": 39.7,
+          "wave": 2.4,
+          "wind": 30.0
+        },
+        {
+          "id": "CORSICA",
+          "name": "Mer de Corse",
+          "lon": 8.0,
+          "lat": 40.4,
+          "wave": 3.3,
+          "wind": 39.6
+        },
+        {
+          "id": "TYRRH",
+          "name": "Mer Tyrrhénienne",
+          "lon": 12.0,
+          "lat": 40.0,
+          "wave": 1.68,
+          "wind": 21.6
+        },
+        {
+          "id": "SICILY",
+          "name": "Canal de Sicile",
+          "lon": 11.2,
+          "lat": 37.7,
+          "wave": 2.34,
+          "wind": 28.6
+        }
+      ],
+      "solver": "HiGHS / SciPy MILP",
+      "elapsed_ms": 15.5,
+      "binary_variables": 30,
+      "constraints": 94,
+      "weights": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "status": "optimal",
+      "objective": 0.683745486326632,
+      "mip_gap": 0.0,
+      "path": [
+        {
+          "leg": "BCN-AJA",
+          "origin": "BCN",
+          "destination": "AJA",
+          "speed": 14,
+          "distance": 335,
+          "sea_time": 26.122894572676234,
+          "dwell": 0,
+          "duration": 26.122894572676234,
+          "fuel": 67.42870214198858,
+          "cost": 52594.38767075109,
+          "co2": 216.1764190672154,
+          "discomfort": 22.75594371664241,
+          "wave": 2.4,
+          "zone": "BALEAR",
+          "departure": 0,
+          "arrival": 26.122894572676234
+        },
+        {
+          "leg": "AJA-CAG",
+          "origin": "AJA",
+          "destination": "CAG",
+          "speed": 14,
+          "distance": 225,
+          "sea_time": 18.17007187272874,
+          "dwell": 6,
+          "duration": 24.17007187272874,
+          "fuel": 51.93983796981724,
+          "cost": 40513.07361645745,
+          "co2": 166.51912053123408,
+          "discomfort": 29.925098925946862,
+          "wave": 3.3,
+          "zone": "CORSICA",
+          "departure": 32.12289457267623,
+          "arrival": 50.29296644540497
+        },
+        {
+          "leg": "CAG-TUN",
+          "origin": "CAG",
+          "destination": "TUN",
+          "speed": 14,
+          "distance": 170,
+          "sea_time": 13.226072478877184,
+          "dwell": 6,
+          "duration": 19.226072478877185,
+          "fuel": 36.72577650855293,
+          "cost": 28646.105676671286,
+          "co2": 117.7428394864207,
+          "discomfort": 10.952510619758193,
+          "wave": 2.34,
+          "zone": "SICILY",
+          "departure": 56.29296644540497,
+          "arrival": 69.51903892428216
+        }
+      ],
+      "ports": [
+        "BCN",
+        "AJA",
+        "CAG",
+        "TUN"
+      ],
+      "totals": {
+        "distance": 730,
+        "duration": 69.51903892428216,
+        "sea_time": 57.51903892428216,
+        "fuel": 156.09431662035877,
+        "cost": 121753.56696387983,
+        "co2": 500.4383790848702,
+        "discomfort": 63.63355326234746,
+        "comfort": 47.47652351975837,
+        "stops": 2,
+        "margin": 8.480961075717843
+      },
+      "lp": {
+        "status": "optimal",
+        "objective": 0.6793389416078635,
+        "deadline_dual": -0.0,
+        "iterations": 13,
+        "fractional_variables": 7,
+        "gap_percent": 0.6444714893026009
+      }
+    },
+    "larger_ship": {
+      "scenario": {
+        "ship": "ATLAS",
+        "weather": "mistral",
+        "deadline": 100.0,
+        "max_wave": 3.5,
+        "fuel_price": 780,
+        "co2_limit": 1500,
+        "min_stops": 2,
+        "required_port": "",
+        "fuel_weight": 0.5,
+        "time_weight": 0.3,
+        "comfort_weight": 0.2
+      },
+      "excluded": [
+        {
+          "leg": "BCN-AJA",
+          "reasons": [
+            "Gabarit ou marge sous quille insuffisante"
+          ]
+        },
+        {
+          "leg": "BCN-CAG",
+          "reasons": [
+            "Gabarit ou marge sous quille insuffisante"
+          ]
+        },
+        {
+          "leg": "MRS-AJA",
+          "reasons": [
+            "Gabarit ou marge sous quille insuffisante"
+          ]
+        },
+        {
+          "leg": "AJA-CAG",
+          "reasons": [
+            "Gabarit ou marge sous quille insuffisante"
+          ]
+        },
+        {
+          "leg": "AJA-CIV",
+          "reasons": [
+            "Gabarit ou marge sous quille insuffisante"
+          ]
+        },
+        {
+          "leg": "CAG-PMO",
+          "reasons": [
+            "Gabarit ou marge sous quille insuffisante"
+          ]
+        },
+        {
+          "leg": "CAG-TUN",
+          "reasons": [
+            "Gabarit ou marge sous quille insuffisante"
+          ]
+        }
+      ],
+      "incompatible_ports": [
+        "AJA",
+        "CAG"
+      ],
+      "weather": [
+        {
+          "id": "LION",
+          "name": "Golfe du Lion",
+          "lon": 4.5,
+          "lat": 42.1,
+          "wave": 3.12,
+          "wind": 39.0
+        },
+        {
+          "id": "BALEAR",
+          "name": "Bassin des Baléares",
+          "lon": 5.2,
+          "lat": 39.7,
+          "wave": 1.36,
+          "wind": 17.0
+        },
+        {
+          "id": "CORSICA",
+          "name": "Mer de Corse",
+          "lon": 8.0,
+          "lat": 40.4,
+          "wave": 2.2,
+          "wind": 26.4
+        },
+        {
+          "id": "TYRRH",
+          "name": "Mer Tyrrhénienne",
+          "lon": 12.0,
+          "lat": 40.0,
+          "wave": 0.805,
+          "wind": 10.3
+        },
+        {
+          "id": "SICILY",
+          "name": "Canal de Sicile",
+          "lon": 11.2,
+          "lat": 37.7,
+          "wave": 1.17,
+          "wind": 14.3
+        }
+      ],
+      "solver": "HiGHS / SciPy MILP",
+      "elapsed_ms": 12.7,
+      "binary_variables": 18,
+      "constraints": 70,
+      "weights": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "status": "optimal",
+      "objective": 1.1159519567714913,
+      "mip_gap": 0.0,
+      "path": [
+        {
+          "leg": "BCN-MRS",
+          "origin": "BCN",
+          "destination": "MRS",
+          "speed": 14,
+          "distance": 205,
+          "sea_time": 16.43787285906729,
+          "dwell": 0,
+          "duration": 16.43787285906729,
+          "fuel": 62.87337818927402,
+          "cost": 49041.23498763374,
+          "co2": 201.5720504748125,
+          "discomfort": 24.19947113705533,
+          "wave": 3.12,
+          "zone": "LION",
+          "departure": 0,
+          "arrival": 16.43787285906729
+        },
+        {
+          "leg": "MRS-CIV",
+          "origin": "MRS",
+          "destination": "CIV",
+          "speed": 14,
+          "distance": 350,
+          "sea_time": 28.064660978895375,
+          "dwell": 6,
+          "duration": 34.064660978895375,
+          "fuel": 111.24479203046785,
+          "cost": 86770.93778376492,
+          "co2": 356.65080324967994,
+          "discomfort": 41.316170233996914,
+          "wave": 3.12,
+          "zone": "LION",
+          "departure": 22.43787285906729,
+          "arrival": 50.502533837962666
+        },
+        {
+          "leg": "CIV-PMO",
+          "origin": "CIV",
+          "destination": "PMO",
+          "speed": 14,
+          "distance": 280,
+          "sea_time": 20.57983690479253,
+          "dwell": 6,
+          "duration": 26.57983690479253,
+          "fuel": 72.93227318590168,
+          "cost": 56887.17308500331,
+          "co2": 233.82086783400078,
+          "discomfort": 2.016901826238213,
+          "wave": 0.805,
+          "zone": "TYRRH",
+          "departure": 56.502533837962666,
+          "arrival": 77.08237074275519
+        },
+        {
+          "leg": "PMO-TUN",
+          "origin": "PMO",
+          "destination": "TUN",
+          "speed": 14,
+          "distance": 200,
+          "sea_time": 14.89569291039496,
+          "dwell": 6,
+          "duration": 20.89569291039496,
+          "fuel": 54.970688614090946,
+          "cost": 42877.13711899094,
+          "co2": 176.23602769677558,
+          "discomfort": 3.083780824774516,
+          "wave": 1.17,
+          "zone": "SICILY",
+          "departure": 83.08237074275519,
+          "arrival": 97.97806365315014
+        }
+      ],
+      "ports": [
+        "BCN",
+        "MRS",
+        "CIV",
+        "PMO",
+        "TUN"
+      ],
+      "totals": {
+        "distance": 1035,
+        "duration": 97.97806365315016,
+        "sea_time": 79.97806365315016,
+        "fuel": 302.0211320197345,
+        "cost": 235576.48297539292,
+        "co2": 968.2797492552688,
+        "discomfort": 70.61632402206497,
+        "comfort": 53.10826312175575,
+        "stops": 3,
+        "margin": 2.0219363468498415
+      },
+      "lp": {
+        "status": "optimal",
+        "objective": 1.1159519567714913,
+        "deadline_dual": -0.0,
+        "iterations": 15,
+        "fractional_variables": 0,
+        "gap_percent": 0
+      }
+    },
+    "impossible_wave_threshold": {
+      "scenario": {
+        "ship": "AURORA",
+        "weather": "storm",
+        "deadline": 78,
+        "max_wave": 0.5,
+        "fuel_price": 780,
+        "co2_limit": 1500,
+        "min_stops": 2,
+        "required_port": "",
+        "fuel_weight": 0.5,
+        "time_weight": 0.3,
+        "comfort_weight": 0.2
+      },
+      "excluded": [
+        {
+          "leg": "BCN-MRS",
+          "reasons": [
+            "Vagues 4.80 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "BCN-AJA",
+          "reasons": [
+            "Vagues 2.40 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "BCN-CAG",
+          "reasons": [
+            "Vagues 2.40 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "MRS-AJA",
+          "reasons": [
+            "Vagues 4.80 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "MRS-CIV",
+          "reasons": [
+            "Vagues 4.80 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "AJA-CAG",
+          "reasons": [
+            "Vagues 3.30 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "AJA-CIV",
+          "reasons": [
+            "Vagues 3.30 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "CAG-PMO",
+          "reasons": [
+            "Vagues 1.68 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "CAG-TUN",
+          "reasons": [
+            "Vagues 2.34 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "CIV-NAP",
+          "reasons": [
+            "Vagues 1.68 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "CIV-PMO",
+          "reasons": [
+            "Vagues 1.68 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "NAP-PMO",
+          "reasons": [
+            "Vagues 1.68 m > seuil 0.50 m"
+          ]
+        },
+        {
+          "leg": "PMO-TUN",
+          "reasons": [
+            "Vagues 2.34 m > seuil 0.50 m"
+          ]
+        }
+      ],
+      "incompatible_ports": [],
+      "weather": [
+        {
+          "id": "LION",
+          "name": "Golfe du Lion",
+          "lon": 4.5,
+          "lat": 42.1,
+          "wave": 4.8,
+          "wind": 60.0
+        },
+        {
+          "id": "BALEAR",
+          "name": "Bassin des Baléares",
+          "lon": 5.2,
+          "lat": 39.7,
+          "wave": 2.4,
+          "wind": 30.0
+        },
+        {
+          "id": "CORSICA",
+          "name": "Mer de Corse",
+          "lon": 8.0,
+          "lat": 40.4,
+          "wave": 3.3,
+          "wind": 39.6
+        },
+        {
+          "id": "TYRRH",
+          "name": "Mer Tyrrhénienne",
+          "lon": 12.0,
+          "lat": 40.0,
+          "wave": 1.68,
+          "wind": 21.6
+        },
+        {
+          "id": "SICILY",
+          "name": "Canal de Sicile",
+          "lon": 11.2,
+          "lat": 37.7,
+          "wave": 2.34,
+          "wind": 28.6
+        }
+      ],
+      "solver": "HiGHS / SciPy MILP",
+      "elapsed_ms": 1.3,
+      "binary_variables": 0,
+      "constraints": 34,
+      "weights": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "status": "infeasible",
+      "message": "Aucun itinéraire réalisable sous ces contraintes.",
+      "suggestions": [
+        "Augmenter la durée maximale ou le plafond de CO₂.",
+        "Vérifier les escales imposées et le gabarit du navire.",
+        "Comparer une autre situation météo ; ne pas relever un seuil réel de sécurité sans validation."
+      ]
+    },
+    "mandatory_marseille": {
+      "scenario": {
+        "ship": "AURORA",
+        "weather": "mistral",
+        "deadline": 100.0,
+        "max_wave": 3.5,
+        "fuel_price": 780,
+        "co2_limit": 1500,
+        "min_stops": 2,
+        "required_port": "MRS",
+        "fuel_weight": 0.5,
+        "time_weight": 0.3,
+        "comfort_weight": 0.2
+      },
+      "excluded": [],
+      "incompatible_ports": [],
+      "weather": [
+        {
+          "id": "LION",
+          "name": "Golfe du Lion",
+          "lon": 4.5,
+          "lat": 42.1,
+          "wave": 3.12,
+          "wind": 39.0
+        },
+        {
+          "id": "BALEAR",
+          "name": "Bassin des Baléares",
+          "lon": 5.2,
+          "lat": 39.7,
+          "wave": 1.36,
+          "wind": 17.0
+        },
+        {
+          "id": "CORSICA",
+          "name": "Mer de Corse",
+          "lon": 8.0,
+          "lat": 40.4,
+          "wave": 2.2,
+          "wind": 26.4
+        },
+        {
+          "id": "TYRRH",
+          "name": "Mer Tyrrhénienne",
+          "lon": 12.0,
+          "lat": 40.0,
+          "wave": 0.805,
+          "wind": 10.3
+        },
+        {
+          "id": "SICILY",
+          "name": "Canal de Sicile",
+          "lon": 11.2,
+          "lat": 37.7,
+          "wave": 1.17,
+          "wind": 14.3
+        }
+      ],
+      "solver": "HiGHS / SciPy MILP",
+      "elapsed_ms": 12.7,
+      "binary_variables": 39,
+      "constraints": 113,
+      "weights": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "status": "optimal",
+      "objective": 0.7457455106243462,
+      "mip_gap": 0.0,
+      "path": [
+        {
+          "leg": "BCN-MRS",
+          "origin": "BCN",
+          "destination": "MRS",
+          "speed": 14,
+          "distance": 205,
+          "sea_time": 16.43787285906729,
+          "dwell": 0,
+          "duration": 16.43787285906729,
+          "fuel": 44.122467074977514,
+          "cost": 34415.52431848246,
+          "co2": 141.4566294423779,
+          "discomfort": 24.19947113705533,
+          "wave": 3.12,
+          "zone": "LION",
+          "departure": 0,
+          "arrival": 16.43787285906729
+        },
+        {
+          "leg": "MRS-AJA",
+          "origin": "MRS",
+          "destination": "AJA",
+          "speed": 14,
+          "distance": 190,
+          "sea_time": 15.23510167425749,
+          "dwell": 6,
+          "duration": 21.23510167425749,
+          "fuel": 43.5939938743694,
+          "cost": 34003.31522200813,
+          "co2": 139.76234436122832,
+          "discomfort": 22.428778127026895,
+          "wave": 3.12,
+          "zone": "LION",
+          "departure": 22.43787285906729,
+          "arrival": 37.672974533324776
+        },
+        {
+          "leg": "AJA-CAG",
+          "origin": "AJA",
+          "destination": "CAG",
+          "speed": 14,
+          "distance": 225,
+          "sea_time": 17.412165299489242,
+          "dwell": 6,
+          "duration": 23.412165299489242,
+          "fuel": 47.14636479847747,
+          "cost": 36774.164542812425,
+          "co2": 151.15124554391878,
+          "discomfort": 12.745275069218733,
+          "wave": 2.2,
+          "zone": "CORSICA",
+          "departure": 43.672974533324776,
+          "arrival": 61.08513983281402
+        },
+        {
+          "leg": "CAG-TUN",
+          "origin": "CAG",
+          "destination": "TUN",
+          "speed": 14,
+          "distance": 170,
+          "sea_time": 12.661338973835715,
+          "dwell": 6,
+          "duration": 18.661338973835715,
+          "fuel": 33.154050123066725,
+          "cost": 25860.159095992047,
+          "co2": 106.29188469455192,
+          "discomfort": 2.6212137010583385,
+          "wave": 1.17,
+          "zone": "SICILY",
+          "departure": 67.08513983281402,
+          "arrival": 79.74647880664973
+        }
+      ],
+      "ports": [
+        "BCN",
+        "MRS",
+        "AJA",
+        "CAG",
+        "TUN"
+      ],
+      "totals": {
+        "distance": 790,
+        "duration": 79.74647880664973,
+        "sea_time": 61.74647880664973,
+        "fuel": 168.0168758708911,
+        "cost": 131053.16317929506,
+        "co2": 538.6621040420769,
+        "discomfort": 61.994738034359294,
+        "comfort": 49.89968612154972,
+        "stops": 3,
+        "margin": 20.253521193350267
+      },
+      "lp": {
+        "status": "optimal",
+        "objective": 0.7457455106243462,
+        "deadline_dual": -0.0,
+        "iterations": 19,
+        "fractional_variables": 0,
+        "gap_percent": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+*.pyc
+.env
+.env.local
+.playwright-mcp/
+runtime/
+*.log
+*.zip
+node_modules/

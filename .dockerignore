@@ -1,0 +1,12 @@
+.venv
+.git
+.env
+.env.local
+docs
+tests
+.pytest_cache
+__pycache__
+.playwright-mcp
+runtime
+*.zip
+node_modules

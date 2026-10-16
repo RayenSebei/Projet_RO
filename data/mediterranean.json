@@ -1,0 +1,591 @@
+{
+  "version": "1.0.0",
+  "provenance": "Scénario synthétique pédagogique — 20 octobre 2026",
+  "departure": "2026-10-20T06:00:00Z",
+  "ships": [
+    {
+      "id": "AURORA",
+      "name": "Aurora",
+      "class_name": "Paquebot de croisière · classe Horizon",
+      "length": 285,
+      "beam": 32,
+      "draft": 7.8,
+      "passengers": 2400,
+      "max_speed": 22,
+      "ref_speed": 18,
+      "ref_fuel": 3.8,
+      "hotel_fuel": 0.45,
+      "sulfur": 0.08,
+      "co2_factor": 3.206
+    },
+    {
+      "id": "ATLAS",
+      "name": "Atlas",
+      "class_name": "Grand paquebot · classe Meridian",
+      "length": 330,
+      "beam": 40,
+      "draft": 9.2,
+      "passengers": 3800,
+      "max_speed": 22,
+      "ref_speed": 18,
+      "ref_fuel": 5.4,
+      "hotel_fuel": 0.65,
+      "sulfur": 0.08,
+      "co2_factor": 3.206
+    }
+  ],
+  "ports": [
+    {
+      "id": "BCN",
+      "name": "Barcelone",
+      "country": "Espagne",
+      "lon": 2.17,
+      "lat": 41.35,
+      "depth": 12.0,
+      "max_length": 360,
+      "window_open": 0,
+      "window_close": 120,
+      "capacity": 3,
+      "dwell": 6,
+      "provenance": "Hypothèses pédagogiques, non validées par les autorités portuaires"
+    },
+    {
+      "id": "MRS",
+      "name": "Marseille",
+      "country": "France",
+      "lon": 5.35,
+      "lat": 43.3,
+      "depth": 11.5,
+      "max_length": 350,
+      "window_open": 0,
+      "window_close": 45,
+      "capacity": 4,
+      "dwell": 6,
+      "provenance": "Hypothèses pédagogiques, non validées par les autorités portuaires"
+    },
+    {
+      "id": "AJA",
+      "name": "Ajaccio",
+      "country": "France",
+      "lon": 8.74,
+      "lat": 41.92,
+      "depth": 9.0,
+      "max_length": 300,
+      "window_open": 10,
+      "window_close": 65,
+      "capacity": 2,
+      "dwell": 6,
+      "provenance": "Hypothèses pédagogiques, non validées par les autorités portuaires"
+    },
+    {
+      "id": "CAG",
+      "name": "Cagliari",
+      "country": "Italie",
+      "lon": 9.11,
+      "lat": 39.2,
+      "depth": 10.0,
+      "max_length": 320,
+      "window_open": 18,
+      "window_close": 90,
+      "capacity": 3,
+      "dwell": 6,
+      "provenance": "Hypothèses pédagogiques, non validées par les autorités portuaires"
+    },
+    {
+      "id": "CIV",
+      "name": "Civitavecchia",
+      "country": "Italie",
+      "lon": 11.78,
+      "lat": 42.09,
+      "depth": 12.5,
+      "max_length": 360,
+      "window_open": 15,
+      "window_close": 80,
+      "capacity": 4,
+      "dwell": 6,
+      "provenance": "Hypothèses pédagogiques, non validées par les autorités portuaires"
+    },
+    {
+      "id": "NAP",
+      "name": "Naples",
+      "country": "Italie",
+      "lon": 14.27,
+      "lat": 40.83,
+      "depth": 11.0,
+      "max_length": 340,
+      "window_open": 24,
+      "window_close": 90,
+      "capacity": 3,
+      "dwell": 6,
+      "provenance": "Hypothèses pédagogiques, non validées par les autorités portuaires"
+    },
+    {
+      "id": "PMO",
+      "name": "Palerme",
+      "country": "Italie",
+      "lon": 13.36,
+      "lat": 38.12,
+      "depth": 10.5,
+      "max_length": 330,
+      "window_open": 24,
+      "window_close": 105,
+      "capacity": 2,
+      "dwell": 6,
+      "provenance": "Hypothèses pédagogiques, non validées par les autorités portuaires"
+    },
+    {
+      "id": "TUN",
+      "name": "La Goulette",
+      "country": "Tunisie",
+      "lon": 10.3,
+      "lat": 36.81,
+      "depth": 10.5,
+      "max_length": 350,
+      "window_open": 0,
+      "window_close": 120,
+      "capacity": 3,
+      "dwell": 6,
+      "provenance": "Hypothèses pédagogiques, non validées par les autorités portuaires"
+    }
+  ],
+  "zones": [
+    {
+      "id": "LION",
+      "name": "Golfe du Lion",
+      "lon": 4.5,
+      "lat": 42.1,
+      "wave": 1.2,
+      "wind": 15
+    },
+    {
+      "id": "BALEAR",
+      "name": "Bassin des Baléares",
+      "lon": 5.2,
+      "lat": 39.7,
+      "wave": 0.8,
+      "wind": 10
+    },
+    {
+      "id": "CORSICA",
+      "name": "Mer de Corse",
+      "lon": 8.0,
+      "lat": 40.4,
+      "wave": 1.0,
+      "wind": 12
+    },
+    {
+      "id": "TYRRH",
+      "name": "Mer Tyrrhénienne",
+      "lon": 12.0,
+      "lat": 40.0,
+      "wave": 0.7,
+      "wind": 9
+    },
+    {
+      "id": "SICILY",
+      "name": "Canal de Sicile",
+      "lon": 11.2,
+      "lat": 37.7,
+      "wave": 0.9,
+      "wind": 11
+    }
+  ],
+  "legs": [
+    {
+      "id": "BCN-MRS",
+      "origin": "BCN",
+      "destination": "MRS",
+      "distance": 205,
+      "zone": "LION",
+      "coordinates": [
+        [
+          2.17,
+          41.35
+        ],
+        [
+          3.2,
+          41.4
+        ],
+        [
+          4.6,
+          42.5
+        ],
+        [
+          5.35,
+          43.3
+        ]
+      ],
+      "capacity": 2
+    },
+    {
+      "id": "BCN-AJA",
+      "origin": "BCN",
+      "destination": "AJA",
+      "distance": 335,
+      "zone": "BALEAR",
+      "coordinates": [
+        [
+          2.17,
+          41.35
+        ],
+        [
+          4.5,
+          41.0
+        ],
+        [
+          7.5,
+          41.3
+        ],
+        [
+          8.74,
+          41.92
+        ]
+      ],
+      "capacity": 3
+    },
+    {
+      "id": "BCN-CAG",
+      "origin": "BCN",
+      "destination": "CAG",
+      "distance": 440,
+      "zone": "BALEAR",
+      "coordinates": [
+        [
+          2.17,
+          41.35
+        ],
+        [
+          4.5,
+          39.8
+        ],
+        [
+          7.8,
+          38.6
+        ],
+        [
+          8.9,
+          38.8
+        ],
+        [
+          9.11,
+          39.2
+        ]
+      ],
+      "capacity": 4
+    },
+    {
+      "id": "MRS-AJA",
+      "origin": "MRS",
+      "destination": "AJA",
+      "distance": 190,
+      "zone": "LION",
+      "coordinates": [
+        [
+          5.35,
+          43.3
+        ],
+        [
+          6.2,
+          42.5
+        ],
+        [
+          7.8,
+          41.8
+        ],
+        [
+          8.74,
+          41.92
+        ]
+      ],
+      "capacity": 5
+    },
+    {
+      "id": "MRS-CIV",
+      "origin": "MRS",
+      "destination": "CIV",
+      "distance": 350,
+      "zone": "LION",
+      "coordinates": [
+        [
+          5.35,
+          43.3
+        ],
+        [
+          7.0,
+          43.4
+        ],
+        [
+          9.6,
+          43.3
+        ],
+        [
+          10.5,
+          42.7
+        ],
+        [
+          11.78,
+          42.09
+        ]
+      ],
+      "capacity": 2
+    },
+    {
+      "id": "AJA-CAG",
+      "origin": "AJA",
+      "destination": "CAG",
+      "distance": 225,
+      "zone": "CORSICA",
+      "coordinates": [
+        [
+          8.74,
+          41.92
+        ],
+        [
+          7.8,
+          41.3
+        ],
+        [
+          7.7,
+          39.5
+        ],
+        [
+          8.5,
+          38.7
+        ],
+        [
+          9.11,
+          39.2
+        ]
+      ],
+      "capacity": 3
+    },
+    {
+      "id": "AJA-CIV",
+      "origin": "AJA",
+      "destination": "CIV",
+      "distance": 205,
+      "zone": "CORSICA",
+      "coordinates": [
+        [
+          8.74,
+          41.92
+        ],
+        [
+          8.3,
+          41.5
+        ],
+        [
+          8.9,
+          41.3
+        ],
+        [
+          9.7,
+          41.4
+        ],
+        [
+          11.78,
+          42.09
+        ]
+      ],
+      "capacity": 4
+    },
+    {
+      "id": "CAG-PMO",
+      "origin": "CAG",
+      "destination": "PMO",
+      "distance": 240,
+      "zone": "TYRRH",
+      "coordinates": [
+        [
+          9.11,
+          39.2
+        ],
+        [
+          9.5,
+          38.9
+        ],
+        [
+          11.0,
+          38.7
+        ],
+        [
+          13.36,
+          38.12
+        ]
+      ],
+      "capacity": 5
+    },
+    {
+      "id": "CAG-TUN",
+      "origin": "CAG",
+      "destination": "TUN",
+      "distance": 170,
+      "zone": "SICILY",
+      "coordinates": [
+        [
+          9.11,
+          39.2
+        ],
+        [
+          9.6,
+          38.5
+        ],
+        [
+          10.6,
+          37.4
+        ],
+        [
+          10.3,
+          36.81
+        ]
+      ],
+      "capacity": 2
+    },
+    {
+      "id": "CIV-NAP",
+      "origin": "CIV",
+      "destination": "NAP",
+      "distance": 135,
+      "zone": "TYRRH",
+      "coordinates": [
+        [
+          11.78,
+          42.09
+        ],
+        [
+          12.6,
+          41.2
+        ],
+        [
+          13.9,
+          40.6
+        ],
+        [
+          14.27,
+          40.83
+        ]
+      ],
+      "capacity": 3
+    },
+    {
+      "id": "CIV-PMO",
+      "origin": "CIV",
+      "destination": "PMO",
+      "distance": 280,
+      "zone": "TYRRH",
+      "coordinates": [
+        [
+          11.78,
+          42.09
+        ],
+        [
+          11.7,
+          40.8
+        ],
+        [
+          12.6,
+          39.2
+        ],
+        [
+          13.36,
+          38.12
+        ]
+      ],
+      "capacity": 4
+    },
+    {
+      "id": "NAP-PMO",
+      "origin": "NAP",
+      "destination": "PMO",
+      "distance": 190,
+      "zone": "TYRRH",
+      "coordinates": [
+        [
+          14.27,
+          40.83
+        ],
+        [
+          13.8,
+          40.0
+        ],
+        [
+          13.36,
+          38.12
+        ]
+      ],
+      "capacity": 5
+    },
+    {
+      "id": "PMO-TUN",
+      "origin": "PMO",
+      "destination": "TUN",
+      "distance": 200,
+      "zone": "SICILY",
+      "coordinates": [
+        [
+          13.36,
+          38.12
+        ],
+        [
+          12.3,
+          38.4
+        ],
+        [
+          11.0,
+          37.8
+        ],
+        [
+          10.6,
+          37.4
+        ],
+        [
+          10.3,
+          36.81
+        ]
+      ],
+      "capacity": 2
+    }
+  ],
+  "regulations": [
+    {
+      "id": "MED_ECA",
+      "name": "MARPOL VI · Med SOx ECA",
+      "limit_sulfur": 0.1,
+      "effective": "2025-05-01",
+      "source": "https://www.imo.org/en/MediaCentre/Pages/WhatsNew-2254.aspx",
+      "scope": "Soufre du combustible uniquement ; équivalences et autres obligations non modélisées."
+    }
+  ],
+  "weather": {
+    "calm": {
+      "label": "Mer calme",
+      "multipliers": [
+        0.65,
+        0.75,
+        0.65,
+        0.8,
+        0.7
+      ]
+    },
+    "mistral": {
+      "label": "Épisode de mistral",
+      "multipliers": [
+        2.6,
+        1.7,
+        2.2,
+        1.15,
+        1.3
+      ]
+    },
+    "storm": {
+      "label": "Forte dégradation",
+      "multipliers": [
+        4.0,
+        3.0,
+        3.3,
+        2.4,
+        2.6
+      ]
+    }
+  }
+}
